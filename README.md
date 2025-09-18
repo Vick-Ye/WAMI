@@ -1,1 +1,1 @@
-OOGA BOOGA
+The nonofficial website for the wobbly aerodynamic model initiative
